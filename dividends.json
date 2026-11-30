@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-11-30T13:15:41+08:00",
+ "updatedAt": "2026-12-01T04:53:44+08:00",
  "note": "整理自公開網頁；officialPay=false 代表發放日未經發行商公告頁直接確認",
  "items": {
   "VOO": [
@@ -141,6 +141,17 @@
   ],
   "00919": [
    {
+    "ex": "2026-12-16",
+    "pay": "2027-01-13",
+    "amount": 1.25,
+    "officialPay": false,
+    "amountEstimated": false,
+    "sources": [
+     "https://tw.stock.yahoo.com/quote/00919.TW/dividend"
+    ],
+    "note": "取自 Yahoo 奇摩股市，未經發行商公告頁直接確認"
+   },
+   {
     "ex": "2026-09-16",
     "pay": "2026-10-15",
     "amount": 1.1,
@@ -235,8 +246,7 @@
      "https://www.cathaysite.com.tw/ETF/detail/ECN?tab=etf5",
      "https://cwapi.cathaysite.com.tw/uploads/07cathaynews__online/6136.pdf",
      "https://tech.tvbs.com.tw/money/4051647"
-    ],
-    "note": "國泰投信 2026/11/02 公告預估 1.25；除息日（11/17）當天 TVBS 報導「實際配發 1.25 元」，故改為非預估。此次未能直接讀取國泰官網確認"
+    ]
    },
    {
     "ex": "2026-08-18",
@@ -285,6 +295,16 @@
     "amountEstimated": false,
     "sources": [
      "https://tw.stock.yahoo.com/quote/00878/dividend",
+     "https://www.cathaysite.com.tw/ETF/detail/ECN?tab=etf5"
+    ]
+   },
+   {
+    "ex": "2025-08-18",
+    "pay": "2025-09-11",
+    "amount": 0.4,
+    "officialPay": true,
+    "amountEstimated": false,
+    "sources": [
      "https://www.cathaysite.com.tw/ETF/detail/ECN?tab=etf5"
     ]
    }
@@ -353,6 +373,16 @@
    {
     "ex": "2025-10-23",
     "pay": "2025-11-14",
+    "amount": 0.866,
+    "officialPay": true,
+    "amountEstimated": false,
+    "sources": [
+     "https://www.yuantafunds.com/myfund/information/1084"
+    ]
+   },
+   {
+    "ex": "2025-07-21",
+    "pay": "2025-08-08",
     "amount": 0.866,
     "officialPay": true,
     "amountEstimated": false,
