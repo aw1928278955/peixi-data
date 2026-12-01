@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T16:39:12+08:00",
+ "updatedAt": "2026-12-01T19:05:49+08:00",
  "note": "資料一律取自 Yahoo（台股：Yahoo 奇摩股市；美股：Yahoo Finance）。officialPay=true 代表 Yahoo 已列出發放日；美股 Yahoo 沒有發放日／記錄日，沿用既有紀錄或依慣例估算",
  "items": {
   "VOO": [
@@ -18,7 +18,7 @@
    {
     "ex": "2026-09-28",
     "pay": "2026-09-30",
-    "amount": 1.8226,
+    "amount": 1.823,
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
@@ -29,7 +29,7 @@
    {
     "ex": "2026-06-26",
     "pay": "2026-06-30",
-    "amount": 1.9622,
+    "amount": 1.962,
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
@@ -40,7 +40,7 @@
    {
     "ex": "2026-03-27",
     "pay": "2026-03-31",
-    "amount": 1.8724,
+    "amount": 1.872,
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
@@ -86,7 +86,7 @@
    {
     "ex": "2026-09-21",
     "pay": "2026-09-25",
-    "amount": 0.31266,
+    "amount": 0.313,
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
@@ -97,7 +97,7 @@
    {
     "ex": "2026-06-22",
     "pay": "2026-06-26",
-    "amount": 0.35215,
+    "amount": 0.352,
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
@@ -108,7 +108,7 @@
    {
     "ex": "2026-03-23",
     "pay": "2026-03-27",
-    "amount": 0.32769,
+    "amount": 0.328,
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
@@ -119,7 +119,7 @@
    {
     "ex": "2025-12-22",
     "pay": "2025-12-26",
-    "amount": 0.32301,
+    "amount": 0.323,
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
@@ -144,12 +144,11 @@
     "ex": "2026-12-16",
     "pay": "2027-01-13",
     "amount": 1.25,
-    "officialPay": false,
+    "officialPay": true,
     "amountEstimated": false,
     "sources": [
      "https://tw.stock.yahoo.com/quote/00919.TW/dividend"
-    ],
-    "note": "Yahoo 頁面快取尚未列出此筆，沿用先前取自 Yahoo 的紀錄；待 Yahoo 更新後以其為準"
+    ]
    },
    {
     "ex": "2026-09-16",
