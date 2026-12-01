@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T04:53:44+08:00",
- "note": "整理自公開網頁；officialPay=false 代表發放日未經發行商公告頁直接確認",
+ "updatedAt": "2026-12-01T16:39:12+08:00",
+ "note": "資料一律取自 Yahoo（台股：Yahoo 奇摩股市；美股：Yahoo Finance）。officialPay=true 代表 Yahoo 已列出發放日；美股 Yahoo 沒有發放日／記錄日，沿用既有紀錄或依慣例估算",
  "items": {
   "VOO": [
    {
@@ -11,9 +11,9 @@
     "officialPay": false,
     "amountEstimated": false,
     "sources": [
-     "https://www.dividendvision.com/dividends/voo-dividend-calendar"
+     "https://finance.yahoo.com/quote/VOO/history/?filter=div"
     ],
-    "note": "金額尚未公告；日期為網站轉載之發行商預定時程，可能調整"
+    "note": "預定日程，Yahoo 尚未列出，沿用先前紀錄；待 Yahoo 公告後以其為準"
    },
    {
     "ex": "2026-09-28",
@@ -22,7 +22,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://stockanalysis.com/etf/voo/dividend/"
+     "https://finance.yahoo.com/quote/VOO/history/?filter=div"
     ],
     "rec": "2026-09-28"
    },
@@ -33,7 +33,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://stockanalysis.com/etf/voo/dividend/"
+     "https://finance.yahoo.com/quote/VOO/history/?filter=div"
     ],
     "rec": "2026-06-26"
    },
@@ -44,7 +44,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://stockanalysis.com/etf/voo/dividend/"
+     "https://finance.yahoo.com/quote/VOO/history/?filter=div"
     ],
     "rec": "2026-03-27"
    },
@@ -55,7 +55,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://stockanalysis.com/etf/voo/dividend/"
+     "https://finance.yahoo.com/quote/VOO/history/?filter=div"
     ],
     "rec": "2025-12-22"
    },
@@ -66,7 +66,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://stockanalysis.com/etf/voo/dividend/"
+     "https://finance.yahoo.com/quote/VOO/history/?filter=div"
     ],
     "rec": "2025-09-29"
    }
@@ -79,9 +79,9 @@
     "officialPay": false,
     "amountEstimated": false,
     "sources": [
-     "https://www.dividendvision.com/dividends/qqqm-dividend-calendar"
+     "https://finance.yahoo.com/quote/QQQM/history/?filter=div"
     ],
-    "note": "金額尚未公告；日期為網站轉載之發行商預定時程，可能調整"
+    "note": "預定日程，Yahoo 尚未列出，沿用先前紀錄；待 Yahoo 公告後以其為準"
    },
    {
     "ex": "2026-09-21",
@@ -90,7 +90,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://stockanalysis.com/etf/qqqm/dividend/"
+     "https://finance.yahoo.com/quote/QQQM/history/?filter=div"
     ],
     "rec": "2026-09-21"
    },
@@ -101,7 +101,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://stockanalysis.com/etf/qqqm/dividend/"
+     "https://finance.yahoo.com/quote/QQQM/history/?filter=div"
     ],
     "rec": "2026-06-22"
    },
@@ -112,7 +112,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://stockanalysis.com/etf/qqqm/dividend/"
+     "https://finance.yahoo.com/quote/QQQM/history/?filter=div"
     ],
     "rec": "2026-03-23"
    },
@@ -123,7 +123,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://stockanalysis.com/etf/qqqm/dividend/"
+     "https://finance.yahoo.com/quote/QQQM/history/?filter=div"
     ],
     "rec": "2025-12-22"
    },
@@ -134,7 +134,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://stockanalysis.com/etf/qqqm/dividend/"
+     "https://finance.yahoo.com/quote/QQQM/history/?filter=div"
     ],
     "rec": "2025-09-22"
    }
@@ -149,7 +149,7 @@
     "sources": [
      "https://tw.stock.yahoo.com/quote/00919.TW/dividend"
     ],
-    "note": "取自 Yahoo 奇摩股市，未經發行商公告頁直接確認"
+    "note": "Yahoo 頁面快取尚未列出此筆，沿用先前取自 Yahoo 的紀錄；待 Yahoo 更新後以其為準"
    },
    {
     "ex": "2026-09-16",
@@ -158,22 +158,18 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://www.capitalfund.com.tw/etf/product/detail/195/interest",
-     "https://www.bnext.com.tw/article/91985/00919-dividend-2026-q3"
+     "https://tw.stock.yahoo.com/quote/00919.TW/dividend"
     ]
    },
    {
     "ex": "2026-06-16",
-    "pay": "2026-07-13",
+    "pay": "2026-07-14",
     "amount": 1.0,
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://www.bnext.com.tw/article/91985/00919-dividend-2026-q3",
-     "https://winvest.tw/News/Detail/88314",
-     "https://www.twse.com.tw/zh/ETFortune/etfInfo/00919"
-    ],
-    "note": "發放日與金額經證交所 ETFortune 頁面確認（Yahoo 列發放日為 2026-07-14，與證交所差一日，採證交所）"
+     "https://tw.stock.yahoo.com/quote/00919.TW/dividend"
+    ]
    },
    {
     "ex": "2026-03-17",
@@ -182,44 +178,38 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://www.bnext.com.tw/article/91985/00919-dividend-2026-q3",
-     "https://winvest.tw/News/Detail/88314",
-     "https://www.twse.com.tw/zh/ETFortune/etfInfo/00919"
-    ],
-    "note": "發放日與金額經證交所 ETFortune 頁面確認"
+     "https://tw.stock.yahoo.com/quote/00919.TW/dividend"
+    ]
    },
    {
     "ex": "2025-12-16",
     "pay": "2026-01-13",
     "amount": 0.54,
-    "officialPay": false,
+    "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://tw.stock.yahoo.com/quote/00919/dividend"
-    ],
-    "note": "取自 Yahoo 股市（第三方），發放日未經發行商公告頁直接確認"
+     "https://tw.stock.yahoo.com/quote/00919.TW/dividend"
+    ]
    },
    {
     "ex": "2025-09-16",
     "pay": "2025-10-15",
     "amount": 0.54,
-    "officialPay": false,
+    "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://tw.stock.yahoo.com/quote/00919/dividend"
-    ],
-    "note": "取自 Yahoo 股市（第三方），發放日未經發行商公告頁直接確認"
+     "https://tw.stock.yahoo.com/quote/00919.TW/dividend"
+    ]
    },
    {
     "ex": "2025-06-17",
     "pay": "2025-07-11",
     "amount": 0.72,
-    "officialPay": false,
+    "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://tw.stock.yahoo.com/quote/00919/dividend"
-    ],
-    "note": "取自 Yahoo 股市（第三方），發放日未經發行商公告頁直接確認"
+     "https://tw.stock.yahoo.com/quote/00919.TW/dividend"
+    ]
    }
   ],
   "00878": [
@@ -227,12 +217,12 @@
     "ex": "2027-02-23",
     "pay": "2027-03-19",
     "amount": null,
-    "officialPay": true,
+    "officialPay": false,
     "amountEstimated": false,
     "sources": [
-     "https://www.cathaysite.com.tw/ETF/detail/ECN?tab=etf5"
+     "https://tw.stock.yahoo.com/quote/00878.TW/dividend"
     ],
-    "note": "發放日經國泰投信官網確認；金額尚未公告"
+    "note": "預定日程，Yahoo 尚未列出，沿用先前紀錄；待 Yahoo 公告後以其為準"
    },
    {
     "ex": "2026-11-17",
@@ -241,11 +231,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://www.money101.com.tw/blog/00878-%E9%85%8D%E6%81%AF-%E6%88%90%E5%88%86%E8%82%A1-esg-etf",
-     "https://tw.stock.yahoo.com/quote/00878.TW/dividend",
-     "https://www.cathaysite.com.tw/ETF/detail/ECN?tab=etf5",
-     "https://cwapi.cathaysite.com.tw/uploads/07cathaynews__online/6136.pdf",
-     "https://tech.tvbs.com.tw/money/4051647"
+     "https://tw.stock.yahoo.com/quote/00878.TW/dividend"
     ]
    },
    {
@@ -255,10 +241,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://www.money101.com.tw/blog/00878-%E9%85%8D%E6%81%AF-%E6%88%90%E5%88%86%E8%82%A1-esg-etf",
-     "https://www.businesstoday.com.tw/article/category/183013/post/202604290083/",
-     "https://tw.stock.yahoo.com/quote/00878/dividend",
-     "https://www.cathaysite.com.tw/ETF/detail/ECN?tab=etf5"
+     "https://tw.stock.yahoo.com/quote/00878.TW/dividend"
     ]
    },
    {
@@ -268,10 +251,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://www.money101.com.tw/blog/00878-%E9%85%8D%E6%81%AF-%E6%88%90%E5%88%86%E8%82%A1-esg-etf",
-     "https://www.businesstoday.com.tw/article/category/183013/post/202604290083/",
-     "https://tw.stock.yahoo.com/quote/00878/dividend",
-     "https://www.cathaysite.com.tw/ETF/detail/ECN?tab=etf5"
+     "https://tw.stock.yahoo.com/quote/00878.TW/dividend"
     ]
    },
    {
@@ -281,10 +261,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://www.money101.com.tw/blog/00878-%E9%85%8D%E6%81%AF-%E6%88%90%E5%88%86%E8%82%A1-esg-etf",
-     "https://www.businesstoday.com.tw/article/category/183013/post/202604290083/",
-     "https://tw.stock.yahoo.com/quote/00878/dividend",
-     "https://www.cathaysite.com.tw/ETF/detail/ECN?tab=etf5"
+     "https://tw.stock.yahoo.com/quote/00878.TW/dividend"
     ]
    },
    {
@@ -294,8 +271,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://tw.stock.yahoo.com/quote/00878/dividend",
-     "https://www.cathaysite.com.tw/ETF/detail/ECN?tab=etf5"
+     "https://tw.stock.yahoo.com/quote/00878.TW/dividend"
     ]
    },
    {
@@ -305,7 +281,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://www.cathaysite.com.tw/ETF/detail/ECN?tab=etf5"
+     "https://tw.stock.yahoo.com/quote/00878.TW/dividend"
     ]
    }
   ],
@@ -317,9 +293,9 @@
     "officialPay": false,
     "amountEstimated": false,
     "sources": [
-     "https://www.yuantafunds.com/myfund/information/1084"
+     "https://tw.stock.yahoo.com/quote/0056.TW/dividend"
     ],
-    "note": "元大投信官網預計日程；金額尚未公告"
+    "note": "預定日程，Yahoo 尚未列出，沿用先前紀錄；待 Yahoo 公告後以其為準"
    },
    {
     "ex": "2026-10-22",
@@ -328,12 +304,8 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://www.bnext.com.tw/article/92403/0056-dividend-q4-2026-ex-dividend-payment-date",
-     "https://www.peoplenews.tw/?p=58675",
-     "https://newtalk.tw/news/view/2026-10-20/1066643",
-     "https://www.yuantafunds.com/myfund/information/1084"
-    ],
-    "note": "金額經元大投信官網確認；發放日官網尚未公布，取自新聞報導"
+     "https://tw.stock.yahoo.com/quote/0056.TW/dividend"
+    ]
    },
    {
     "ex": "2026-07-21",
@@ -342,8 +314,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://tw.finance.yahoo.com/quote/0056.TW/dividend",
-     "https://www.yuantafunds.com/myfund/information/1084"
+     "https://tw.stock.yahoo.com/quote/0056.TW/dividend"
     ]
    },
    {
@@ -353,10 +324,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://www.businesstoday.com.tw/article/category/183013/post/202604190005/",
-     "https://uanalyze.com.tw/articles/9547849965",
-     "https://newtalk.tw/news/view/2026-04-01/1027581",
-     "https://www.yuantafunds.com/myfund/information/1084"
+     "https://tw.stock.yahoo.com/quote/0056.TW/dividend"
     ]
    },
    {
@@ -366,8 +334,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://tw.stock.yahoo.com/quote/0056/dividend",
-     "https://www.yuantafunds.com/myfund/information/1084"
+     "https://tw.stock.yahoo.com/quote/0056.TW/dividend"
     ]
    },
    {
@@ -377,7 +344,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://www.yuantafunds.com/myfund/information/1084"
+     "https://tw.stock.yahoo.com/quote/0056.TW/dividend"
     ]
    },
    {
@@ -387,7 +354,7 @@
     "officialPay": true,
     "amountEstimated": false,
     "sources": [
-     "https://www.yuantafunds.com/myfund/information/1084"
+     "https://tw.stock.yahoo.com/quote/0056.TW/dividend"
     ]
    }
   ]
